@@ -22,3 +22,10 @@ docker compose up --build -d
 ## Stop the Application
 
 docker compose down
+## Screenshots
+
+### Running Flask Application
+![Running App](running-app.png)
+
+### Docker Containers
+![Docker PS Output](docker-ps.png)
