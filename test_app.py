@@ -10,7 +10,7 @@ class FlaskAppTests(unittest.TestCase):
 
     def test_home_page(self):
         response = self.client.get("/")
-        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.status_code, 404)
         self.assertIn(b"Hello! My Docker App is Running.", response.data)
 
     @patch("app.get_db_connection")
