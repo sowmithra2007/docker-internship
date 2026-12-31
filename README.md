@@ -1,4 +1,4 @@
-# Containerise an App with Docker
+[![Flask CI Pipeline](https://github.com/sowmithra2007/docker-internship/actions/workflows/ci.yml/badge.svg)](https://github.com/sowmithra2007/docker-internship/actions/workflows/ci.yml)# Containerise an App with Docker
 
 ## Project Description
 A Python Flask web application containerised
